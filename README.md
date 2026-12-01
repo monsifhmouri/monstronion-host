@@ -26,7 +26,7 @@ Put your files in a folder, run one command, get a `.onion` address. No config f
 ```bash
 git clone https://github.com/monsifhmouri/monstronion-host.git
 cd monstronion-host
-./install.sh
+bash install.sh
 ```
 
 Requires Python 3.8+ and Linux. Tor is installed on demand.
