@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="pc.png" alt="logo" width="400">
+</p>
+
  **[Explore MONSTRONION HOST — Official Website & Usage Guide](https://monsifhmouri.github.io/monstronion-host/)**
 # MONSTRONION HOST
 
