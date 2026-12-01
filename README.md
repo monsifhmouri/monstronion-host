@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="pc.png" alt="logo" width="400">
+  <img src="pc.png" alt="logo" width="600">
 </p>
 
  **[Explore MONSTRONION HOST — Official Website & Usage Guide](https://monsifhmouri.github.io/monstronion-host/)**
